@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACC Programs | Purdue Polytechnic</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+   <link rel="icon" type="image/x-icon" href="images/favicon.png" />
+
+  
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="#"> <h1> Purdue Applied &amp; Creative Computing</h1>
+</a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#quiz">Find My Major</a></li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" style="color:var(--gold)!important"
+             href="https://polytechnic.purdue.edu/academic-areas/acc#undergraduate"
+             target="_blank" rel="noopener">Apply </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <p>9 undergraduate programs at Purdue Polytechnic. Hover a card to preview courses, then take the quiz to find your fit.</p>
+    
+  </div>
+</header>
+
+
+<section id="programs" class="py-5" style="background:#111" aria-labelledby="prog-heading">
+  <div class="container">
+    <p class="section-title" id="prog-heading">Undergraduate Programs</p>
+    <p class="section-sub">Hover any card to flip it and see key courses.</p>
+
+    <div class="row g-4" role="list">
+
+      
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#E8A020"
+             tabindex="0" aria-label="Animation and Visual Effects — hover to preview courses"
+             onclick="openModal('avfx')" onkeydown="if(event.key==='Enter')openModal('avfx')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" 
+                   src="images/animation-visual-effects.jpg"
+                   alt="animation-visual-effects" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Animation &amp; Visual Effects</h3>
+                <p class="card-text">Combine real and virtual worlds for film, broadcast and interactive media.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">3D / VFX</span>
+                  <span class="prog-badge ms-1">Creative</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#E8A020">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-avfx"></div>
+              <button class="btn-view" onclick="openModal('avfx');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#C9A84C"
+             tabindex="0" aria-label="Computer and Information Technology — hover to preview courses"
+             onclick="openModal('cit')" onkeydown="if(event.key==='Enter')openModal('cit')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/Comp&IT.jpg"
+                   alt="Computer and Information Technology " />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Computer &amp; Information Technology</h3>
+                <p class="card-text">Manage applications, databases and networks to keep organisations running.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Systems</span>
+                  <span class="prog-badge ms-1">IT Mgmt</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#C9A84C">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-cit"></div>
+              <button class="btn-view" onclick="openModal('cit');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#2471A3"
+             tabindex="0" aria-label="Computing Infrastructure and Network Engineering — hover to preview courses"
+             onclick="openModal('cinet')" onkeydown="if(event.key==='Enter')openModal('cinet')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/network-engineering-technology.jpg"
+                   alt="Network cables and infrastructure" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Computing Infrastructure &amp; Network Engineering</h3>
+                <p class="card-text">Design enterprise networks and solve infrastructure challenges at scale.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Networking</span>
+                  <span class="prog-badge ms-1">Cloud</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#2471A3">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-cinet"></div>
+              <button class="btn-view" onclick="openModal('cinet');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#C0392B"
+             tabindex="0" aria-label="Cybersecurity — hover to preview courses"
+             onclick="openModal('cyber')" onkeydown="if(event.key==='Enter')openModal('cyber')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/cybersecurity.jpg"
+                   alt="Cybersecurity" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Cybersecurity</h3>
+                <p class="card-text">Build and defend secure networks; investigate breaches and track threats.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Defence</span>
+                  <span class="prog-badge ms-1">Forensics</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#C0392B">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-cyber"></div>
+              <button class="btn-view" onclick="openModal('cyber');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#1E8449"
+             tabindex="0" aria-label="Data Analytics — hover to preview courses"
+             onclick="openModal('data')" onkeydown="if(event.key==='Enter')openModal('data')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/data-analytics.jpg"
+                   alt="Data analytics " />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Data Analytics, Technologies &amp; Applications</h3>
+                <p class="card-text">Leverage machine learning and statistics to extract insight from complex datasets.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">ML / AI</span>
+                  <span class="prog-badge ms-1">Visualisation</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#1E8449">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-data"></div>
+              <button class="btn-view" onclick="openModal('data');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#8E44AD"
+             tabindex="0" aria-label="Game Development — hover to preview courses"
+             onclick="openModal('game')" onkeydown="if(event.key==='Enter')openModal('game')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/game-design.jpg"
+                   alt="Game development" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Game Development</h3>
+                <p class="card-text">Build virtual worlds for entertainment, education and simulation. Ranked #15 nationally.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Unity/Unreal</span>
+                  <span class="prog-badge ms-1">#15 National</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#8E44AD">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-game"></div>
+              <button class="btn-view" onclick="openModal('game');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#D35400"
+             tabindex="0" aria-label="Themed Entertainment Design — hover to preview courses"
+             onclick="openModal('ted')" onkeydown="if(event.key==='Enter')openModal('ted')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/themed-entertainment-experiences.jpg"
+                   alt="Theme park and entertainment design" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Themed Entertainment Design</h3>
+                <p class="card-text">Design theme parks, museums and immersive experiences across digital and physical worlds.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">XR / Immersive</span>
+                  <span class="prog-badge ms-1">Narrative</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#D35400">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-ted"></div>
+              <button class="btn-view" onclick="openModal('ted');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#16A085"
+             tabindex="0" aria-label="UX Design — hover to preview courses"
+             onclick="openModal('ux')" onkeydown="if(event.key==='Enter')openModal('ux')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/ux-design.jpg"
+                   alt="UX design" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">UX Design</h3>
+                <p class="card-text">Research users, prototype solutions and design interfaces that delight people.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Research</span>
+                  <span class="prog-badge ms-1">Prototyping</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#16A085">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-ux"></div>
+              <button class="btn-view" onclick="openModal('ux');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" role="listitem">
+        <div class="flip-outer" style="--accent:#2E86C1"
+             tabindex="0" aria-label="Web Programming and Design — hover to preview courses"
+             onclick="openModal('web')" onkeydown="if(event.key==='Enter')openModal('web')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img class="card-img-top" loading="lazy"
+                   src="images/web-programming.jpg"
+                   alt="Web development and coding" />
+              <div class="card-accent"></div>
+              <div class="card-body">
+                <h3 class="card-title">Web Programming &amp; Design</h3>
+                <p class="card-text">Build secure, user-friendly web apps with PHP, JavaScript and MySQL.</p>
+                <div class="mt-2 mb-2">
+                  <span class="prog-badge">Full-Stack</span>
+                  <span class="prog-badge ms-1">PHP / JS</span>
+                </div>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat"></i> Hover to flip</p>
+              </div>
+            </div>
+            <div class="flip-back" style="--accent:#2E86C1">
+              <div class="back-accent"></div>
+              <p class="back-title">Key Courses</p>
+              <div id="preview-web"></div>
+              <button class="btn-view" onclick="openModal('web');event.stopPropagation()">View All Courses →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="quiz" class="py-5" aria-labelledby="quiz-heading">
+  <div class="container">
+    <p class="section-title" id="quiz-heading">Find My Major</p>
+    <p class="section-sub">10 questions — we'll recommend the ACC program that fits you best.</p>
+
+    <div class="quiz-wrap">
+      <div class="prog-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="qProgress">
+        <div class="prog-fill" id="qBar"></div>
+      </div>
+
+      <div id="qSteps"></div>
+
+      <div class="quiz-result" id="qResult" aria-live="polite">
+        <p class="result-label">Your Best-Fit Program</p>
+        <p class="result-prog" id="rName"></p>
+        <p class="result-why"  id="rWhy"></p>
+        <span class="result-pct" id="rPct"></span>
+        <br><br>
+        <button class="btn-next me-2" onclick="openResultModal()">View Courses</button>
+        <button class="btn-next" style="background:transparent;border:1px solid var(--gold);color:var(--gold)" onclick="resetQuiz()">Retake</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="container">
+    <p><span class="brand">ACC</span> — Applied &amp; Creative Computing</p>
+    <p>Purdue Polytechnic Institute · West Lafayette, IN</p>
+    <p class="mt-2">
+      <a href="https://polytechnic.purdue.edu/academic-areas/acc#undergraduate" target="_blank" rel="noopener">
+        ACC Undergraduate Programs 
+      </a>
+    </p>
+  </div>
+</footer>
+
+
+<div class="modal fade" id="courseModal" tabindex="-1"
+     aria-labelledby="modalTitle" aria-modal="true" role="dialog">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title" id="modalTitle"></h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn-next">Full Curriculum ↗</a>
+        <button class="btn-next ms-2"
+                style="background:transparent;border:1px solid var(--gold);color:var(--gold)"
+                data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+const programs = {
+   avfx: {
+    title:'Animation & Visual Effects', accent:'#E8A020',
+    url:'https://polytechnic.purdue.edu/academics/animation-and-visual-effects',
+    careers:['VFX Artist','3D Animator','Motion Graphics Designer','Compositor','Technical Director','Previsualization Artist'],
+    preview:[
+      { code: 'CGT 11200', name: 'Sketching For Visualization And Communication' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 24100', name: 'Introduction To Computer Animation' },
+
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CGT 11200', name: 'Sketching For Visualization And Communication' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 12300', name: 'Animation Foundations' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+      { code: 'CGT 14700', name: 'Visual Effects Introduction' },
+      { code: 'CGT 17208', name: 'User Experience Design Studio I: Fundamentals' },
+      { code: 'CGT 20500', name: 'Portfolio Review' },
+      { code: 'CGT 24100', name: 'Introduction To Computer Animation' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+      { code: 'CGT 27000', name: 'Introduction To Data Visualization' },
+      { code: 'CGT 30505', name: 'Portfolio II' },
+      { code: 'CGT 40500', name: 'Senior Portfolio Review' },
+      { code: 'CGT 41101', name: 'Contemporary Problems In Applied Computer Graphics I' },
+      { code: 'CGT 41201', name: 'Contemporary Problems In Applied Computer Graphics II' },
+      { code: 'CGT 44200', name: 'Production For Computer Animation' },
+      { code: 'CGT 45001', name: 'Computer Graphics Professional Practices II' },
+    ]
+  }
+],
+  },
+  cit: {
+    title:'Computer & Information Technology', accent:'#C9A84C',
+    url:'https://polytechnic.purdue.edu/academics/computer-and-information-technology',
+    careers:['IT Manager','Systems Administrator','Cloud Engineer','Database Administrator','DevOps Engineer','IT Consultant'],
+    preview:[
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 18000', name: 'Introduction To Systems Development' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 18000', name: 'Introduction To Systems Development' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+      { code: 'CNIT 25501', name: 'Object-Oriented Programming Introduction' },
+      { code: 'CNIT 27000', name: 'Cybersecurity Fundamentals I' },
+      { code: 'CNIT 27200', name: 'Database Fundamentals' },
+      { code: 'CNIT 28000', name: 'Systems Analysis And Design Methods' },
+      { code: 'CNIT 32000', name: 'Policy, Regulation, And Globalization In Information Technology' },
+      { code: 'CNIT 48000', name: 'Managing Information Technology Projects' },
+    ]
+  },
+  {
+    label: 'Programming Selective',
+    courses: [
+      { code: 'CNIT 31500', name: 'Systems Programming' },
+      { code: 'CNIT 32500', name: 'Object-Oriented Application Development' },
+    ]
+  },
+  {
+    label: 'Database Selective',
+    courses: [
+      { code: 'CNIT 37200', name: 'Database Programming' },
+      { code: 'CNIT 39200', name: 'Enterprise Data Management' },
+    ]
+  }
+],
+  },
+  cinet: {
+    title:'Computing Infrastructure & Network Engineering', accent:'#2471A3',
+    url:'https://polytechnic.purdue.edu/academics/computing-infrastructure-and-network-engineering-technology',
+    careers:['Network Engineer','Cloud Architect','Infrastructure Analyst','Systems Engineer','NOC Engineer','Solutions Architect'],
+    preview:[
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+      { code: 'CNIT 25501', name: 'Object-Oriented Programming Introduction' },
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+      { code: 'CNIT 25501', name: 'Object-Oriented Programming Introduction' },
+      { code: 'CNIT 27000', name: 'Cybersecurity Fundamentals I' },
+      { code: 'CNIT 27200', name: 'Database Fundamentals' },
+      { code: 'CNIT 31500', name: 'Systems Programming' },
+      { code: 'CNIT 34400', name: 'Network Engineering Fundamentals' },
+      { code: 'CNIT 34000', name: 'UNIX Administration' },
+      { code: 'CNIT 34220', name: 'Network Administration' },
+      { code: 'CNIT 34500', name: 'Internetwork Design And Implementation' },
+      { code: 'CNIT 34600', name: 'Wireless Networks' },
+      { code: 'CNIT 45500', name: 'Network Security' },
+      { code: 'CNIT 48000', name: 'Managing Information Technology Projects' },
+    ]
+  },
+  {
+    label: 'Choose One',
+    courses: [
+      { code: 'CNIT 18000', name: 'Introduction To Systems Development' },
+      { code: 'CNIT 18200', name: 'System And Organizational Security' },
+    ]
+  },
+  {
+    label: 'Choose One',
+    courses: [
+      { code: 'CNIT 32000', name: 'Policy, Regulation, And Globalization In Information Technology' },
+      { code: 'CNIT 37100', name: 'Cyberlaw And Ethics' },
+    ]
+  },
+  {
+    label: 'Computing Infrastructure Selective (choose two)',
+    courses: [
+      { code: 'CNIT 41700', name: 'Critical Infrastructure Security' },
+      { code: 'CNIT 43500', name: 'Advanced Network Services' },
+      { code: 'CNIT 44500', name: 'Advanced Internetwork Routing And Switching' },
+      { code: 'CNIT 44600', name: 'Advanced Wireless Networks' },
+      { code: 'CNIT 45600', name: 'Wireless Security And Management' },
+      { code: 'CNIT 47000', name: 'Incident Response Management' },
+      { code: 'CNIT 55500', name: 'Advanced Network Security' },
+    ]
+  }
+],
+  },
+  cyber: {
+    title:'Cybersecurity',  accent:'#C0392B',
+    url:'https://polytechnic.purdue.edu/academics/cybersecurity',
+    careers:['Security Analyst','Penetration Tester','Digital Forensics Investigator','SOC Analyst','Incident Responder','CISO'],
+    preview:[
+      { code: 'CNIT 32300', name: 'Basic Cyberforensics' },
+      { code: 'CNIT 42200', name: 'Cyber Criminology' },
+      { code: 'CNIT 45500', name: 'Network Security' },
+      { code: 'CNIT 47000', name: 'Incident Response Management' },
+    ],
+    semesters: [
+  {
+    label: 'Computer and Information Technology Courses',
+    courses: [
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 18200', name: 'System And Organizational Security' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+      { code: 'CNIT 25501', name: 'Object-Oriented Programming Introduction' },
+      { code: 'CNIT 27000', name: 'Cybersecurity Fundamentals I' },
+      { code: 'CNIT 27200', name: 'Database Fundamentals' },
+      { code: 'CNIT 34000', name: 'UNIX Administration' },
+      { code: 'CNIT 34220', name: 'Network Administration' },
+      { code: 'CNIT 34400', name: 'Network Engineering Fundamentals' },
+      { code: 'CNIT 48000', name: 'Managing Information Technology Projects' },
+    ]
+  },
+  {
+    label: 'Cybersecurity Courses',
+    courses: [
+      { code: 'CNIT 27100', name: 'Cybersecurity Fundamentals II' },
+      { code: 'CNIT 37000', name: 'Introduction To Cryptography' },
+      { code: 'CNIT 37100', name: 'Cyberlaw And Ethics' },
+      { code: 'CNIT 32300', name: 'Basic Cyberforensics' },
+      { code: 'CNIT 42200', name: 'Cyber Criminology' },
+      { code: 'CNIT 45500', name: 'Network Security' },
+      { code: 'CNIT 47000', name: 'Incident Response Management' },
+      { code: 'CNIT 47100', name: 'Vulnerability Analysis And Testing' },
+    ]
+  },
+  {
+    label: 'Cybersecurity Selectives (choose 3)',
+    courses: [
+      { code: 'CNIT 31500', name: 'Systems Programming' },
+      { code: 'CNIT 32200', name: 'Research Methodology And Design' },
+      { code: 'CNIT 34600', name: 'Wireless Networks' },
+      { code: 'CNIT 41500', name: 'Advanced Coding Security' },
+      { code: 'CNIT 41700', name: 'Critical Infrastructure Security' },
+      { code: 'CNIT 42100', name: 'Mobile Forensics' },
+      { code: 'CNIT 44500', name: 'Advanced Internetwork Routing And Switching' },
+      { code: 'CNIT 45600', name: 'Wireless Security And Management' },
+      { code: 'CNIT 47700', name: 'Blockchain' },
+      { code: 'CNIT 48300', name: 'Applied Machine Learning' },
+      { code: 'CNIT 51100', name: 'Foundations In Homeland Security Studies' },
+      { code: 'CNIT 51200', name: 'Managing Resources And Applications For Homeland Security' },
+      { code: 'CNIT 52300', name: 'File System Forensics' },
+      { code: 'CNIT 52500', name: 'Mobile And Embedded Device Forensics' },
+      { code: 'CNIT 55500', name: 'Advanced Network Security' },
+      { code: 'CNIT 55700', name: 'Advanced Research Topics In Cyber Forensics' },
+    ]
+  }
+],
+    
+  },
+  data: {
+    title:'Data Analytics, Technologies & Applications', accent:'#1E8449',
+    url:'https://polytechnic.purdue.edu/academics/data-analytics-technologies-and-applications',
+    careers:['Data Analyst','Data Scientist','BI Developer','ML Engineer','Data Engineer','Analytics Consultant'],
+    preview:[
+      { code: 'CNIT 27200', name: 'Database Fundamentals' },
+      { code: 'CNIT 32200', name: 'Research Methodology And Design' },
+      { code: 'CNIT 37200', name: 'Database Programming' },
+      { code: 'CNIT 39200', name: 'Enterprise Data Management' },
+    ],
+    semesters: [
+  {
+    label: 'Computer and Information Technology Core Courses',
+    courses: [
+      { code: 'CNIT 15501', name: 'Introduction To Software Development Concepts' },
+      { code: 'CNIT 17600', name: 'Information Technology Architectures' },
+      { code: 'CNIT 18000', name: 'Introduction To Systems Development' },
+      { code: 'CNIT 24200', name: 'System Administration' },
+      { code: 'CNIT 25501', name: 'Object-Oriented Programming Introduction' },
+      { code: 'CNIT 27000', name: 'Cybersecurity Fundamentals I' },
+      { code: 'CNIT 28000', name: 'Systems Analysis And Design Methods' },
+      { code: 'CNIT 32000', name: 'Policy, Regulation, And Globalization In Information Technology' },
+      { code: 'CNIT 48000', name: 'Managing Information Technology Projects' },
+    ]
+  },
+  {
+    label: 'DATA Core Courses',
+    courses: [
+      { code: 'CNIT 27200', name: 'Database Fundamentals' },
+      { code: 'CNIT 32200', name: 'Research Methodology And Design' },
+      { code: 'CNIT 37200', name: 'Database Programming' },
+      { code: 'CNIT 39200', name: 'Enterprise Data Management' },
+      { code: 'CNIT 48200', name: 'Six Sigma Data Quality For Continuous Improvement' },
+      { code: 'CNIT 48300', name: 'Applied Machine Learning' },
+      { code: 'CNIT 48400', name: 'Applications In Data Science' },
+    ]
+  }
+],
+  },
+  game: {
+    title:'Game Development',  accent:'#8E44AD',
+    url:'https://polytechnic.purdue.edu/academics/game-development',
+    careers:['Game Designer','Gameplay Programmer','Level Designer','Technical Artist','Game Producer','Simulation Developer'],
+    preview:[
+      { code: 'CGT 10501', name: 'Introduction To Games' },
+      { code: 'CGT 11505', name: 'Scripting And Computational Thinking' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CGT 10501', name: 'Introduction To Games' },
+      { code: 'CGT 11505', name: 'Scripting And Computational Thinking' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+      { code: 'CGT 17208', name: 'User Experience Design Studio I: Fundamentals' },
+      { code: 'CGT 20500', name: 'Portfolio Review' },
+      { code: 'CGT 24500', name: 'Game Development I: Core Skills And Technologies' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+      { code: 'CGT 25500', name: 'Game Development II: Design And Psychology' },
+      { code: 'CGT 27000', name: 'Introduction To Data Visualization' },
+      { code: 'CGT 30505', name: 'Portfolio II' },
+      { code: 'CGT 36500', name: 'Game Development Practicum' },
+      { code: 'CGT 40500', name: 'Senior Portfolio Review' },
+      { code: 'CGT 41101', name: 'Contemporary Problems In Applied Computer Graphics I' },
+      { code: 'CGT 41201', name: 'Contemporary Problems In Applied Computer Graphics II' },
+      { code: 'CGT 45001', name: 'Computer Graphics Professional Practices II' },
+    ]
+  }
+],
+  },
+  ted: {
+    title:'Themed Entertainment Design', accent:'#D35400',
+    url:'https://polytechnic.purdue.edu/academics/themed-entertainment-design',
+    careers:['Experience Designer','Creative Director','Show Designer','Attraction Concept Artist','Immersive Environment Designer','XR Developer'],
+    preview:[
+      { code: 'CGT 11200', name: 'Sketching For Visualization And Communication' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11700', name: 'Illustrating For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CGT 11200', name: 'Sketching For Visualization And Communication' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11700', name: 'Illustrating For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 12300', name: 'Animation Foundations' },
+      { code: 'CGT 14700', name: 'Visual Effects Introduction' },
+      { code: 'CGT 20400', name: 'Introduction To Themed Attraction Design' },
+      { code: 'CGT 20500', name: 'Portfolio Review' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+      { code: 'CGT 25100', name: 'Principles Of Creative Design' },
+      { code: 'CGT 30505', name: 'Portfolio II' },
+      { code: 'CGT 31300', name: 'Digital Painting I For Computer Graphics' },
+      { code: 'CGT 31700', name: 'Planning And Communicating Themed Attraction Design' },
+      { code: 'CGT 32800', name: 'Business Of Themed Entertainment' },
+      { code: 'CGT 36700', name: 'Previsualization In Themed Entertainment' },
+      { code: 'CGT 40500', name: 'Senior Portfolio Review' },
+      { code: 'CGT 40700', name: 'Current And Future Trends In Themed Attraction Design' },
+      { code: 'CGT 41101', name: 'Contemporary Problems In Applied Computer Graphics I' },
+      { code: 'CGT 44200', name: 'Production For Computer Animation' },
+      { code: 'CGT 45001', name: 'Computer Graphics Professional Practices II' },
+    ]
+  }
+],
+  },
+  ux: {
+    title:'UX Design', accent:'#16A085',
+    url:'https://polytechnic.purdue.edu/academics/ux-design',
+    careers:['UX Designer','Product Designer','UX Researcher','Interaction Designer','Information Architect','UX Lead'],
+    preview:[
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+      { code: 'CGT 17207', name: 'User Experience Design Experience Studio I' },
+      { code: 'CGT 17208', name: 'User Experience Design Studio I: Fundamentals' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+    ],
+    semesters: [
+  {
+    label: 'Departmental/Program Major Courses',
+    courses: [
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+      { code: 'CGT 17207', name: 'User Experience Design Experience Studio I' },
+      { code: 'CGT 17208', name: 'User Experience Design Studio I: Fundamentals' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+      { code: 'CGT 27000', name: 'Introduction To Data Visualization' },
+      { code: 'CGT 27108', name: 'User Experience Design Studio II: Screen' },
+      { code: 'CGT 27207', name: 'User Experience Design Experience Studio II' },
+      { code: 'CGT 27208', name: 'User Experience Design Studio III: Cross-Channel' },
+      { code: 'CGT 37108', name: 'User Experience Design Studio IV: Strategy' },
+      { code: 'CGT 37207', name: 'User Experience Design Experience Studio III' },
+      { code: 'CGT 37208', name: 'User Experience Design Studio V: Specialization' },
+      { code: 'CGT 41101', name: 'Contemporary Problems In Applied Computer Graphics I' },
+      { code: 'CGT 41201', name: 'Contemporary Problems In Applied Computer Graphics II' },
+      { code: 'CGT 45001', name: 'Computer Graphics Professional Practices II' },
+    ]
+  }
+],
+    
+  },
+  web: {
+    title:'Web Programming & Design', accent:'#2E86C1',
+    url:'https://polytechnic.purdue.edu/academics/web-programming-and-design',
+    careers:['Full-Stack Developer','Front-End Developer','Back-End Developer','Web App Engineer','UI Developer','Digital Agency Lead'],
+    preview:[
+      { code: 'CGT 11505', name: 'Scripting And Computational Thinking' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+    ],
+    semesters: [
+  {
+    label: 'Required Major Courses',
+    courses: [
+      { code: 'CGT 11505', name: 'Scripting And Computational Thinking' },
+      { code: 'CGT 11600', name: 'Geometric Modeling For Visualization And Communication' },
+      { code: 'CGT 11800', name: 'Fundamentals Of Imaging Technology' },
+      { code: 'CGT 14100', name: 'Internet Foundations Technologies And Development' },
+      { code: 'CGT 17208', name: 'User Experience Design Studio I: Fundamentals' },
+      { code: 'CGT 25001', name: 'Computer Graphics Professional Practices I' },
+      { code: 'CGT 25300', name: 'Front-End Web Development' },
+      { code: 'CGT 35300', name: 'Principles Of Interactive And Dynamic Media' },
+      { code: 'CGT 35600', name: 'Web Programming, Development And Data Integration' },
+      { code: 'CGT 37000', name: 'Interactive Data Visualization' },
+      { code: 'CGT 41101', name: 'Contemporary Problems In Applied Computer Graphics I' },
+      { code: 'CGT 41201', name: 'Contemporary Problems In Applied Computer Graphics II' },
+      { code: 'CGT 45001', name: 'Computer Graphics Professional Practices II' },
+      { code: 'CGT 45600', name: 'Advanced Web Programming, Development And Data Integration' },
+    ]
+  }
+],
+  }
+};
+
+Object.entries(programs).forEach(([key, p]) => {
+  const el = document.getElementById('preview-' + key);
+  if (el) el.innerHTML = p.preview.map(c =>
+    `<div class="back-course"><span class="back-code">${c.code}</span><span class="back-name">${c.name}</span></div>`
+  ).join('');
+});
+
+/* ── Modal — build and show ── */
+const bsModal = new bootstrap.Modal(document.getElementById('courseModal'));
+
+function openModal(key) {
+  const p = programs[key];
+  document.getElementById('modalTitle').textContent = '  ' + p.title;
+  document.getElementById('modalLink').href = p.url;
+  document.querySelector('.modal-content').style.setProperty('--accent', p.accent);
+
+  let html = `<div class="modal-stripe"></div>`;
+  p.semesters.forEach(s => {
+    html += `<p class="sem-label">${s.label}</p>`;
+    s.courses.forEach(c => {
+      html += `<div class="course-row">
+        <span class="course-code">${c.code}</span>
+        <span class="course-name">${c.name}</span>
+      </div>`;
+    });
+  });
+  html += `<p class="career-label">Career Pathways</p>`;
+  p.careers.forEach(c => { html += `<span class="career-tag">${c}</span>`; });
+
+  document.getElementById('modalBody').innerHTML = html;
+  bsModal.show();
+}
+
+const isTouch = () => window.matchMedia('(hover: none)').matches;
+document.querySelectorAll('.flip-outer').forEach(card => {
+  card.addEventListener('click', e => {
+    if (!isTouch()) return;
+    if (card.classList.contains('flipped')) {
+      if (!e.target.closest('.btn-view')) {
+        const key = card.querySelector('[id^="preview-"]').id.replace('preview-', '');
+        openModal(key);
+      }
+    } else {
+      document.querySelectorAll('.flip-outer.flipped').forEach(c => c.classList.remove('flipped'));
+      card.classList.add('flipped');
+      e.stopPropagation();
+    }
+  });
+});
+document.addEventListener('click', e => {
+  if (!e.target.closest('.flip-outer'))
+    document.querySelectorAll('.flip-outer.flipped').forEach(c => c.classList.remove('flipped'));
+});
+
+/* ── Quiz engine ── */
+const questions = [
+  {text:'What kind of problem excites you most?', opts:[
+    {label:'Creating something visual people will see or play',   scores:{ compt:2,game:2,ted:1}},
+    {label:'Making complex systems work reliably and securely',   scores:{cit:2,cinet:2,cyber:1}},
+    {label:'Finding hidden patterns inside massive datasets',     scores:{data:3}},
+    {label:'Designing experiences that make people feel something',scores:{ux:2,ted:2}},
+  ]},
+  {text:'Which workspace sounds most like you?', opts:[
+    {label:'A studio with drawing tablets and render farms',  scores:{ compt:3,game:1}},
+    {label:'A server room or network operations centre',      scores:{cinet:3,cit:1}},
+    {label:'A data science lab full of Jupyter notebooks',    scores:{data:3}},
+    {label:'A design studio with whiteboards and post-its',   scores:{ux:3,ted:1}},
+  ]},
+  {text:'How do you feel about writing code?', opts:[
+    {label:'Love it — the more architecture the better',       scores:{cit:2,cinet:2,web:1}},
+    {label:'Design or data is my real passion',                scores:{data:1,ux:1}},
+    {label:'I like it when it powers something creative',      scores:{game:2,web:2, compt:1}},
+    {label:'I prefer concepts and narratives over code',       scores:{ted:2,ux:1}},
+  ]},
+  {text:'Which industry excites you most?', opts:[
+    {label:'Film, TV, streaming or advertising',               scores:{ compt:3}},
+    {label:'Enterprise tech, cloud or cybersecurity',          scores:{cit:2,cinet:1,cyber:2}},
+    {label:'Gaming, interactive media or simulation',          scores:{game:3}},
+    {label:'Theme parks, museums or immersive entertainment',  scores:{ted:3}},
+  ]},
+  {text:'If you could be known for one skill, what would it be?', opts:[
+    {label:"Keeping systems safe — no unauthorised access",    scores:{cyber:3}},
+    {label:'Creating visuals or animations that go viral',     scores:{ compt:2,game:1}},
+    {label:'Turning messy data into clear, actionable insight',scores:{data:3}},
+    {label:'Building polished, fast websites and apps',        scores:{web:3,ux:1}},
+  ]},
+  {text:'How do you prefer to work?', opts:[
+    {label:'Deep solo focus — headphones on, hard problem',    scores:{cyber:1,data:1}},
+    {label:'Small creative teams building things together',    scores:{game:2, compt:1}},
+    {label:'Working directly with users to learn their needs', scores:{ux:3,ted:1}},
+    {label:'Cross-functional projects where all skills matter',scores:{cit:1,data:1,web:1}},
+  ]},
+  {text:'How do you think about security?', opts:[
+    {label:'Fascinated by how attackers think',                scores:{cyber:3}},
+    {label:"Important, but I'm more excited about building",   scores:{web:1,game:1}},
+    {label:'I care about protecting users and data by design', scores:{ux:2,data:1}},
+    {label:'I want networks that never go down',               scores:{cinet:3}},
+  ]},
+  {text:'Pick your ideal capstone project:', opts:[
+    {label:'A short animated film or VFX showreel',            scores:{ compt:3}},
+    {label:'A fully playable game with original levels',       scores:{game:3}},
+    {label:'A live analytics dashboard for a real business',   scores:{data:3}},
+    {label:'A full-stack web app with a polished UI',          scores:{web:2,ux:1}},
+  ]},
+  {text:'Maths and stats — friend or foe?', opts:[
+    {label:'Love them — I think in models and algorithms',     scores:{data:3}},
+    {label:'Fine when applied to real hands-on problems',      scores:{cinet:2,cit:1}},
+    {label:'Prefer logic and systems over pure maths',         scores:{cyber:2,web:1}},
+    {label:'I express myself through visuals, not equations',  scores:{ compt:2,ux:1,ted:1}},
+  ]},
+  {text:'Five years after graduation you see yourself…', opts:[
+    {label:'Leading a security ops centre or investigation',   scores:{cyber:3}},
+    {label:'Working at a studio, theme park or game publisher',scores:{game:2,ted:2, compt:1}},
+    {label:'As a product designer or UX lead at a tech firm',  scores:{ux:3,web:1}},
+    {label:'Managing IT infrastructure or data systems',       scores:{cit:2,cinet:1,data:1}},
+  ]},
+];
+
+const whys = {
+   compt: 'Your creative instincts and love of visual storytelling point straight to Animation & VFX.',
+  cit:  'Your focus on reliability and tech management is a perfect fit for Computer & IT.',
+  cinet:'You think in networks and infrastructure — Computing Infrastructure & Network Engineering is your calling.',
+  cyber:'You think like an attacker and care about defence. Cybersecurity is where your vigilance becomes a career.',
+  data: 'You find patterns where others see noise. Data Analytics is built for you.',
+  game: 'You want to build worlds people play in. Game Development gives you exactly that.',
+  ted:  'You think in narratives and spaces. Themed Entertainment turns that into theme parks and museums.',
+  ux:   'You are driven by empathy and "why is this confusing?" UX Design is your home.',
+  web:  'You love building things on the internet that look great and work fast. Web Programming fits perfectly.',
+};
+
+const answers = {};
+let currentQ = 0, resultKey = null;
+
+function buildQuiz() {
+  document.getElementById('qSteps').innerHTML = questions.map((q, i) => `
+    <div class="quiz-step ${i === 0 ? 'active' : ''}" id="qs${i}">
+      <p class="q-num">Question ${i + 1} of ${questions.length}</p>
+      <p class="q-text">${q.text}</p>
+      <div role="radiogroup" aria-label="Answer options">
+        ${q.opts.map((o, j) => `
+          <div class="q-opt" tabindex="0" role="radio" aria-checked="false"
+               onclick="pick(${i},${j})" onkeydown="if(event.key==='Enter')pick(${i},${j})">
+            ${o.label}
+          </div>`).join('')}
+      </div>
+      <div class="quiz-nav">
+        <button class="btn-back-q" style="visibility:${i === 0 ? 'hidden' : 'visible'}" onclick="goBack(${i})">← Back</button>
+        <button class="btn-next" id="qnext${i}" disabled
+                onclick="${i < questions.length - 1 ? `goNext(${i})` : 'showResult()'}">
+          ${i < questions.length - 1 ? 'Next →' : 'See My Result '}
+        </button>
+      </div>
+    </div>`).join('');
+}
+
+function pick(qi, oi) {
+  document.querySelectorAll(`#qs${qi} .q-opt`).forEach((el, j) => {
+    el.classList.toggle('selected', j === oi);
+    el.setAttribute('aria-checked', j === oi);
+  });
+  answers[qi] = oi;
+  document.getElementById('qnext' + qi).disabled = false;
+}
+
+function goNext(qi) {
+  document.getElementById('qs' + qi).classList.remove('active');
+  document.getElementById('qs' + (qi + 1)).classList.add('active');
+  setBar(++currentQ);
+}
+
+function goBack(qi) {
+  document.getElementById('qs' + qi).classList.remove('active');
+  document.getElementById('qs' + (qi - 1)).classList.add('active');
+  setBar(--currentQ);
+}
+
+function setBar(q) {
+  const pct = (q / questions.length) * 100;
+  document.getElementById('qBar').style.width = pct + '%';
+  document.getElementById('qProgress').setAttribute('aria-valuenow', pct);
+}
+
+function showResult() {
+  document.getElementById('qs' + (questions.length - 1)).classList.remove('active');
+  document.getElementById('qBar').style.width = '100%';
+
+  const scores = Object.fromEntries(Object.keys(programs).map(k => [k, 0]));
+  questions.forEach((q, qi) => {
+    const oi = answers[qi];
+    if (oi !== undefined)
+      Object.entries(q.opts[oi].scores).forEach(([k, v]) => { scores[k] += v; });
+  });
+
+  const [key, score] = Object.entries(scores).sort((a, b) => b[1] - a[1])[0];
+  resultKey = key;
+
+  document.getElementById('rName').textContent = programs[key].title;
+  document.getElementById('rWhy').textContent  = whys[key];
+  document.getElementById('rPct').textContent  = Math.min(97, Math.round((score / 30) * 100)) + '% Match';
+  const result = document.getElementById('qResult');
+  result.classList.add('show');
+  result.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function openResultModal() { if (resultKey) openModal(resultKey); }
+
+function resetQuiz() {
+  Object.keys(answers).forEach(k => delete answers[k]);
+  currentQ = 0; resultKey = null;
+  document.getElementById('qResult').classList.remove('show');
+  buildQuiz();
+  setBar(0);
+  document.getElementById('quiz').scrollIntoView({ behavior: 'smooth' });
+}
+
+buildQuiz();
+</script>
+</body>
+</html>
